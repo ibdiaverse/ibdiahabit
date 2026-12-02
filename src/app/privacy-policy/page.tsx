@@ -1,12 +1,12 @@
 import type { Metadata } from "next";
 import { Container } from "@/components/ui/Container";
-import { siteConfig } from "@/config/site";
+import { absoluteUrl, siteConfig } from "@/config/site";
 
 export const metadata: Metadata = {
   title: "Privacy Policy",
   description: `Privacy Policy for ${siteConfig.name}, the free offline, ad-free habit tracker by ${siteConfig.developer}.`,
-  alternates: { canonical: "/privacy-policy" },
-  openGraph: { url: "/privacy-policy", title: `Privacy Policy | ${siteConfig.name}` },
+  alternates: { canonical: absoluteUrl("/privacy-policy/") },
+  openGraph: { url: absoluteUrl("/privacy-policy/"), title: `Privacy Policy | ${siteConfig.name}` },
 };
 
 /** Marks information that must be filled in before publishing. */

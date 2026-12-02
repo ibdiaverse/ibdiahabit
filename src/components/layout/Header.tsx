@@ -2,7 +2,7 @@ import Image from "next/image";
 import Link from "next/link";
 import { Menu } from "lucide-react";
 import { Container } from "@/components/ui/Container";
-import { navLinks, siteConfig } from "@/config/site";
+import { asset, navLinks, siteConfig } from "@/config/site";
 
 const linkClass = "text-sm font-semibold text-muted transition-colors hover:text-primary-dark";
 
@@ -27,7 +27,7 @@ export function Header() {
     <header className="sticky top-0 z-40 border-b border-line bg-background/95 backdrop-blur-sm">
       <Container className="flex h-16 items-center justify-between">
         <Link href="/" className="flex items-center gap-2.5" aria-label={`${siteConfig.name} home`}>
-          <Image src="/images/logo.webp" alt="" width={32} height={32} className="h-8 w-8 rounded-lg" priority />
+          <Image src={asset("/images/logo.webp")} alt="" width={32} height={32} className="h-8 w-8 rounded-lg" priority />
           <span className="text-lg font-extrabold tracking-tight">{siteConfig.name}</span>
         </Link>
 

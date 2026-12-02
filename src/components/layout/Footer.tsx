@@ -1,7 +1,7 @@
 import Image from "next/image";
 import Link from "next/link";
 import { Container } from "@/components/ui/Container";
-import { navLinks, siteConfig } from "@/config/site";
+import { asset, navLinks, siteConfig } from "@/config/site";
 
 export function Footer() {
   const year = new Date().getFullYear();
@@ -11,7 +11,7 @@ export function Footer() {
         <div className="flex flex-col gap-8 sm:flex-row sm:items-start sm:justify-between">
           <div>
             <div className="flex items-center gap-2.5">
-              <Image src="/images/logo.webp" alt="" width={28} height={28} className="h-7 w-7 rounded-lg" />
+              <Image src={asset("/images/logo.webp")} alt="" width={28} height={28} className="h-7 w-7 rounded-lg" />
               <span className="font-extrabold">{siteConfig.name}</span>
             </div>
             <p className="mt-2 text-sm text-muted">{siteConfig.tagline}</p>

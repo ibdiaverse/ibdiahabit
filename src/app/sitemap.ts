@@ -1,9 +1,11 @@
 import type { MetadataRoute } from "next";
-import { siteConfig } from "@/config/site";
+import { absoluteUrl } from "@/config/site";
+
+export const dynamic = "force-static";
 
 export default function sitemap(): MetadataRoute.Sitemap {
   return [
-    { url: `${siteConfig.url}/`, changeFrequency: "monthly", priority: 1 },
-    { url: `${siteConfig.url}/privacy-policy`, changeFrequency: "yearly", priority: 0.5 },
+    { url: absoluteUrl("/"), changeFrequency: "monthly", priority: 1 },
+    { url: absoluteUrl("/privacy-policy/"), changeFrequency: "yearly", priority: 0.5 },
   ];
 }
